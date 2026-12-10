@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My To-Do List</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Get it done.</h1>
+  <p id="status" aria-live="polite"></p>
+  <div class="bar"><div id="fill"></div></div>
+  <section class="card">
+    <form id="form">
+      <input id="text" placeholder="What needs doing?" aria-label="New task" maxlength="120" required>
+      <select id="priority" aria-label="Priority">
+        <option value="high">High priority</option>
+        <option value="medium" selected>Medium priority</option>
+        <option value="low">Low priority</option>
+      </select>
+      <button class="add">Add task</button>
+    </form>
+    <nav>
+      <button data-f="all">All</button>
+      <button data-f="open">To do</button>
+      <button data-f="done">Done</button>
+    </nav>
+    <ul id="list"></ul>
+    <p id="empty"></p>
+    <button id="clear">Clear done tasks</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
